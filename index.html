@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">Cloth</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <ul class="menu" id="menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#location">Location</a></li>
+    <li id="guestItem"><button class="login" id="openLogin">Log in / Register</button></li>
+    <li id="userItem" hidden><a href="#dashboard" id="dashLink">Dashboard</a></li>
+    <li id="logoutItem" hidden><button class="login" id="logoutBtn">Log out</button></li>
+  </ul>
+</header>
+
+<main id="storefront">
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Focus.<br>Motivation.</h1>
+    <p>Silence now, success later.</p>
+    <a href="#products" class="cta">Shop now</a>
+  </div>
+  <div class="hero-photos" aria-hidden="true">
+    <img src="images/img-00.webp" alt="" class="hp hp1">
+    <img src="images/img-05.webp" alt="" class="hp hp2">
+    <img src="images/img-04.webp" alt="" class="hp hp3">
+  </div>
+</section>
+
+<section class="shop" id="products">
+  <div class="shop-head">
+    <h2>Shop</h2>
+    <input type="search" id="search" class="search" placeholder="Search clothes" aria-label="Search clothes">
+    <div class="filters" role="group" aria-label="Filter products">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="tops">Tops</button>
+      <button class="chip" data-filter="hoodies">Hoodies &amp; knits</button>
+      <button class="chip" data-filter="bottoms">Pants</button>
+    </div>
+  </div>
+  <div class="grid">
+  <article class="card" data-name="Basic T-Shirt" data-price="15" data-cat="tops">
+    <div class="photo"><img src="images/img-07.webp" alt="Basic T-Shirt" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Basic T-Shirt</h3>
+      <p class="desc">Ruched cotton tee, three colours</p>
+      <div class="row"><p class="price">$15</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Bow Oversized Tee" data-price="18" data-cat="tops">
+    <div class="photo"><img src="images/img-05.webp" alt="Bow Oversized Tee" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Bow Oversized Tee</h3>
+      <p class="desc">Drop-shoulder fit with a pink bow print</p>
+      <div class="row"><p class="price">$18</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Navy Polo Top" data-price="20" data-cat="tops">
+    <div class="photo"><img src="images/img-06.webp" alt="Navy Polo Top" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Navy Polo Top</h3>
+      <p class="desc">Fitted collar top with a small embroidered mark</p>
+      <div class="row"><p class="price">$20</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Blue Flare-Sleeve Top" data-price="22" data-cat="tops">
+    <div class="photo"><img src="images/img-02.webp" alt="Blue Flare-Sleeve Top" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Blue Flare-Sleeve Top</h3>
+      <p class="desc">Asymmetric strap, draped front</p>
+      <div class="row"><p class="price">$22</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Butterfly Flare Top" data-price="22" data-cat="tops">
+    <div class="photo"><img src="images/img-03.webp" alt="Butterfly Flare Top" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Butterfly Flare Top</h3>
+      <p class="desc">Off-shoulder knit with butterfly details</p>
+      <div class="row"><p class="price">$22</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Draped Off-Shoulder Top" data-price="24" data-cat="tops">
+    <div class="photo"><img src="images/img-01.webp" alt="Draped Off-Shoulder Top" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Draped Off-Shoulder Top</h3>
+      <p class="desc">Gathered neckline, long gathered sleeves</p>
+      <div class="row"><p class="price">$24</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Cardigan Tube Set" data-price="34" data-cat="tops">
+    <div class="photo"><img src="images/img-12.webp" alt="Cardigan Tube Set" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Cardigan Tube Set</h3>
+      <p class="desc">Knit tube top with a cropped cardigan</p>
+      <div class="row"><p class="price">$34</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Varsity Hoodie" data-price="42" data-cat="hoodies">
+    <div class="photo"><img src="images/img-00.webp" alt="Varsity Hoodie" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Varsity Hoodie</h3>
+      <p class="desc">Navy hoodie with white panel stripes</p>
+      <div class="row"><p class="price">$42</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Sport Hoodie" data-price="35" data-cat="hoodies">
+    <div class="photo"><img src="images/img-13.webp" alt="Sport Hoodie" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Sport Hoodie</h3>
+      <p class="desc">Grey zip hoodie with an asymmetric collar</p>
+      <div class="row"><p class="price">$35</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Star Off-Shoulder Sweatshirt" data-price="30" data-cat="hoodies">
+    <div class="photo"><img src="images/img-08.webp" alt="Star Off-Shoulder Sweatshirt" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Star Off-Shoulder Sweatshirt</h3>
+      <p class="desc">Navy sweatshirt with a single strap</p>
+      <div class="row"><p class="price">$30</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Graphic Off-Shoulder Sweatshirt" data-price="32" data-cat="hoodies">
+    <div class="photo"><img src="images/img-09.webp" alt="Graphic Off-Shoulder Sweatshirt" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Graphic Off-Shoulder Sweatshirt</h3>
+      <p class="desc">Soft grey sweatshirt, loose neckline</p>
+      <div class="row"><p class="price">$32</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Bow Knit Sweater" data-price="40" data-cat="hoodies">
+    <div class="photo"><img src="images/img-11.webp" alt="Bow Knit Sweater" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Bow Knit Sweater</h3>
+      <p class="desc">Burgundy cable knit with a bow neckline</p>
+      <div class="row"><p class="price">$40</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Varsity 99 Knit Sweater" data-price="45" data-cat="hoodies">
+    <div class="photo"><img src="images/img-10.webp" alt="Varsity 99 Knit Sweater" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Varsity 99 Knit Sweater</h3>
+      <p class="desc">Chunky cable knit with striped trim</p>
+      <div class="row"><p class="price">$45</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Jogger Pants" data-price="28" data-cat="bottoms">
+    <div class="photo"><img src="images/img-16.webp" alt="Jogger Pants" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Jogger Pants</h3>
+      <p class="desc">Grey balloon joggers</p>
+      <div class="row"><p class="price">$28</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Embroidered Joggers" data-price="30" data-cat="bottoms">
+    <div class="photo"><img src="images/img-15.webp" alt="Embroidered Joggers" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Embroidered Joggers</h3>
+      <p class="desc">Black joggers with side embroidery</p>
+      <div class="row"><p class="price">$30</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Striped Tie Wide Pants" data-price="36" data-cat="bottoms">
+    <div class="photo"><img src="images/img-17.webp" alt="Striped Tie Wide Pants" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Striped Tie Wide Pants</h3>
+      <p class="desc">White wide leg with a knotted stripe sash</p>
+      <div class="row"><p class="price">$36</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Ribbon Denim Jeans" data-price="38" data-cat="bottoms">
+    <div class="photo"><img src="images/img-04.webp" alt="Ribbon Denim Jeans" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Ribbon Denim Jeans</h3>
+      <p class="desc">Light wash wide leg with pink ribbons</p>
+      <div class="row"><p class="price">$38</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Layered Wrap Pants" data-price="38" data-cat="bottoms">
+    <div class="photo"><img src="images/img-18.webp" alt="Layered Wrap Pants" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Layered Wrap Pants</h3>
+      <p class="desc">Relaxed pants with a printed wrap layer</p>
+      <div class="row"><p class="price">$38</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  <article class="card" data-name="Graphic Wide-Leg Pants" data-price="40" data-cat="bottoms">
+    <div class="photo"><img src="images/img-14.webp" alt="Graphic Wide-Leg Pants" loading="lazy" width="640" height="800"></div>
+    <div class="info">
+      <h3>Graphic Wide-Leg Pants</h3>
+      <p class="desc">Black wide leg with a printed waist tie</p>
+      <div class="row"><p class="price">$40</p><button class="login order">Order</button></div>
+    </div>
+  </article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Cloth</h2>
+  <p>Cloth is a small clothing marketplace in Phnom Penh. We bring together everyday tops, hoodies, knits and pants from our own label and from independent sellers.</p>
+  <p>Sellers list their pieces, our team checks each listing, and customers order in a few taps. Silence now, success later.</p>
+</section>
+<section class="contact" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <p>Visit us at the Royal University of Phnom Penh, Russian Federation Blvd, Phnom Penh.</p>
+    <p>Email: <a href="mailto:chinhpich@chinhpich">chinhpich@chinhpich</a></p>
+    <form id="contactForm" class="stack">
+      <input id="cName" placeholder="Your name" required>
+      <input id="cEmail" type="email" placeholder="Email" required>
+      <textarea id="cText" rows="4" placeholder="Message" required></textarea>
+      <button class="login">Send message</button>
+    </form>
+    <p class="btnrow"><a class="cta" href="https://www.google.com/maps/dir/?api=1&destination=Royal+University+of+Phnom+Penh" target="_blank" rel="noopener">Get directions</a> <a href="https://www.google.com/maps/search/?api=1&query=Royal+University+of+Phnom+Penh" target="_blank" rel="noopener">Open in Google Maps</a></p>
+  </div>
+  <div class="map" id="location"><iframe title="Royal University of Phnom Penh" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=104.8845%2C11.5640%2C104.8965%2C11.5730&amp;layer=mapnik&amp;marker=11.5685%2C104.8905"></iframe></div>
+</section>
+</main>
+
+<section class="dashboard" id="dashboard" hidden>
+  <a href="#home" class="back">&larr; Back to shop</a>
+  <div id="dashBody"></div>
+</section>
+
+<div class="modal" id="modal" hidden>
+  <form class="box" id="loginForm">
+    <button type="button" class="close" id="closeLogin" aria-label="Close">&times;</button>
+    <h2>Log in / Register</h2>
+    <input type="email" id="email" placeholder="Email" autocomplete="email" required>
+    <input type="password" id="pass" placeholder="Password (min 4 characters)" autocomplete="current-password" required minlength="4">
+    <select id="role" aria-label="Account type"><option value="customer">Register as customer</option><option value="seller">Register as seller</option></select>
+    <button type="submit" class="login">Log in</button>
+    <button type="button" class="login secondary" id="registerBtn">Create account</button>
+    <p id="msg" role="status"></p>
+    <small class="hint">Demo admin: admin@cloth.com / admin123</small>
+  </form>
+</div>
+
+<button id="scrollBtn" class="scrollbtn" aria-label="Scroll down">&#8595;</button>
+<div class="toast" id="toast" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
